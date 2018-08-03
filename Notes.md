@@ -122,7 +122,7 @@ Note:
 Before Joyous imports an event it checks if that event already exists. 
 (the UID property is used for matching)
 If it already does then it will only be updated as a new revision if if this is a newer version
-(The timestamp property is used.)
+(The last-modified property is used.)
 This avoids duplicates and unessary revisions 
 
 Joyous converts events from the iCalendar file into simple, multiday or
