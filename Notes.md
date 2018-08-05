@@ -106,9 +106,9 @@ But you might not consider the party as //really// being on January 1.  (After a
 
 ## Import ##
 
-iCalendar is the common calendar file format.  Google, Meetup, Facebook, Thunderbird, etc can generate iCalendar (.ics) files for a whole calendar of events or just one event.
+iCalendar is the common calendar file format.  Google, Meetup, Facebook, Outlook, Thunderbird, etc can generate iCalendar (.ics) files for a whole calendar of events or just one event.
 
-Importing events from an iCalendar file is done via the settings tab of editing a calendar page.  The events will be impported as the children of this page.
+Importing events from an iCalendar file is done via the settings tab of editing a calendar page.  The events will be imported as the children of this page.
 
 Steps for iCalendar import
 Pick a calendar page, or create a new one.
