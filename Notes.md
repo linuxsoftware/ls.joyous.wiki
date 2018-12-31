@@ -49,7 +49,7 @@ Jouous provides several model classes
 * SimpleEventPage
 * MultidayEventPage
 * RecurringEventPage
-* MultidayRecurringEventPage [TODO]
+* MultidayRecurringEventPage
 * ExtraInfoPage
 * CancellationPage
 * PostponementPage
@@ -61,7 +61,7 @@ These can be customized by inheritance and by extending their templates.
 The CalendarPage is the heart of the Joyous application.
 
 Users can display the calendar in a Monthly, Weekly, or List* View. 
-(TODO Joyous view settings?)
+(via the Settings tab)
 
 There are actually multiple list views
 
