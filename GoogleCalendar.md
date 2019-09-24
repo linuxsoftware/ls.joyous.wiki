@@ -1,5 +1,6 @@
 
 ## Integration
+### Subscribe
 You can subscribe to a Joyous calendar in GoogleCalendar. To do this:
 
 Log in to your GoogleCalendar
@@ -10,7 +11,7 @@ Log in to your GoogleCalendar
 1. Exit settings by clicking "<-" up the top-left.
 
 GoogleCalendar will now display your Joyous events and will sync with changes that are made.
-
+### Import
 You can also export from GoogleCalendar and import in to a Joyous calendar. To do this:
 
 1. Log in to your GoogleCalendar
