@@ -13,11 +13,7 @@ then multiday events, then recurring events, each as a new event type.
 But mainly it is for usability.  We ask the user for the type of event up front
 and then we only display the options that make sense for that kind of event.
 
-So the database has completely separate models for SimpleEventPage,
-MultidayEventPage, RecurringEventPage and PostponementPage.  Each of which must
-be queried to get all the events occurring.  This seems a bit clumsy.
-It is also not easy to convert an event from one type to another.  The user must
-create a new event, manually copy the data over, and then delete the old one.
+So the database has completely separate models for `SimpleEventPage, <https://joyous.readthedocs.io/en/latest/topics/events.html#simpleeventpage>`_ `MultidayEventPage, <https://joyous.readthedocs.io/en/latest/topics/events.html#multidayeventpage>`_ `RecurringEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#recurringeventpage>`_ and `PostponementPage <https://joyous.readthedocs.io/en/latest/topics/events.html#postponementpage>`_ .  Each of which must be queried to get all the events occurring.  This seems a bit clumsy.  It is also not easy to convert an event from one type to another.  The user must create a new event, manually copy the data over, and then delete the old one.
 
 When MultidayRecurringEventPage was added I used a different technique.  
 I modified RecurringEventPage to add a num_days field, but hide it from being
