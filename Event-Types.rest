@@ -3,7 +3,8 @@ Why are there several different event types?
 
 **A discussion document.**  Please add your suggestions and thoughts.
 
-Why are there several different event types?
+Why are
+there several different event types?
 All events could be entered as `MultidayRecurringEventPage <https://joyous.readthedocs.io/en/latest/reference/models/events.html#multidayrecurringeventpage>`_
 with the "until date" set the same as "from date" if they don't repeat
 and with "number of days" set to 1 if the event occurs over just the one day.
