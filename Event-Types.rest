@@ -65,7 +65,7 @@ concrete models.  PostponementPage is interesting as it is both an event and an 
 `Cancellation <https://joyous.readthedocs.io/en/latest/reference/models/events.html#ls.joyous.models.CancellationPage>`_
 with a new SimpleEventPage or MultidayEventPage.
 
-Another approach would be to combine **all** the fields into one *omni*event model
+Another approach would be to combine **all** the fields into one omni-event model
 and also store what type of event it is.  Then use Javascript in the form to
 hide or display the relevant fields.
 
