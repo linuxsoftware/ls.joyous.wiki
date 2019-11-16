@@ -36,7 +36,7 @@ exists just as a proxy model which exposes this field.  It does not exist as a s
 But Wagtail does not have great support for proxy models
 (`Issue 4973 <https://github.com/wagtail/wagtail/issues/4973>`_)
 and so this requires the trickery of 
-HiddenNumDaysPanel 
+HiddenNumDaysPanel,  
 as trying to edit a MultidayRecurringEventPage will bring up the form for
 RecurringEventPage instead.
 The calculations for 
