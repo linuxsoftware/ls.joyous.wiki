@@ -66,7 +66,7 @@ concrete models.  PostponementPage is interesting as it is both an event and an 
 with a new SimpleEventPage or MultidayEventPage.
 
 Another approach would be to combine **all** the fields into one omni-event model
-and also store what type of event it is.  Then use Javascript in the form to
+and also store what type of event it is.  Then use Javascript on the form to
 hide or display the relevant fields.
 
 Questions for users of Joyous:
