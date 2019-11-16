@@ -44,7 +44,7 @@ The calculations for
 `when <https://joyous.readthedocs.io/en/latest/reference/models/events.html#ls.joyous.models.RecurringEventPage.when>`_, 
 and 
 `_getMyFirstDatetimeTo <https://joyous.readthedocs.io/en/latest/reference/models/events.html#ls.joyous.models.RecurringEventPage._getMyFirstDatetimeTo>`_
-take account of num_days, so separate versions are not required for RecurringEventPage and MultidayRecurringEventPage.
+take account of num_days, so separate versions of these are not required for RecurringEventPage and MultidayRecurringEventPage.
 
 If `EventBase <https://joyous.readthedocs.io/en/latest/reference/models/events.html#eventbase>`_
 which all the event types inherit from
