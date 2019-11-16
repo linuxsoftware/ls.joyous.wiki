@@ -3,9 +3,9 @@ Why are there several different event types?
 
 **A discussion document.**  Please add your suggestions and thoughts.
 
-Why are
-there several different event types?
-All events could be entered as `MultidayRecurringEventPage <https://joyous.readthedocs.io/en/latest/reference/models/events.html#multidayrecurringeventpage>`_
+Why are there several different event types?
+All events could be entered as 
+```MultidayRecurringEventPage`` <https://joyous.readthedocs.io/en/latest/topics/events.html#multidayrecurringeventpage>`_ 
 with the "until date" set the same as "from date" if they don't repeat
 and with "number of days" set to 1 if the event occurs over just the one day.
 
@@ -14,19 +14,39 @@ then multiday events, then recurring events, each as a new event type.
 But mainly it is for usability.  We ask the user for the type of event up front
 and then we only display the options that make sense for that kind of event.
 
-So the database has completely separate models for `SimpleEventPage, <https://joyous.readthedocs.io/en/latest/topics/events.html#simpleeventpage>`_ `MultidayEventPage, <https://joyous.readthedocs.io/en/latest/topics/events.html#multidayeventpage>`_ `RecurringEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#recurringeventpage>`_ and `PostponementPage <https://joyous.readthedocs.io/en/latest/topics/events.html#postponementpage>`_ .  Each of which must be queried to get all the events occurring.  This seems a bit clumsy.  It is also not easy to convert an event from one type to another.  The user must create a new event, manually copy the data over, and then delete the old one.
+So the database has completely separate models for 
+`SimpleEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#simpleeventpage>`_ ,
+`MultidayEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#multidayeventpage>`_,
+`RecurringEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#recurringeventpage>`_ 
+and 
+`PostponementPage <https://joyous.readthedocs.io/en/latest/topics/events.html#postponementpage>`_.
+Each of which must be queried to get all the events occurring.  This seems a bit clumsy.
+It also means it is not easy to convert an event from one type to another.  The user must
+create a new event, manually copy the data over, and then delete the old one.
 
-When MultidayRecurringEventPage was added I used a different technique.  
-I modified RecurringEventPage to add a num_days field, but hide it from being
-displayed.  MultidayRecurringEventPage exists just as a proxy model which
-exposes this field.  It does not exist as a separate model in the database.
+When `MultidayRecurringEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#multidayrecurringeventpage>`_ 
+was added I used a different technique.  
+I modified 
+`RecurringEventPage <https://joyous.readthedocs.io/en/latest/reference/models/events.html#recurringeventpage>`_
+to add a 
+`num_days <https://joyous.readthedocs.io/en/latest/reference/models/events.html#ls.joyous.models.RecurringEventPage.num_days>`_
+field, but hide it from being displayed.  
+`MultidayRecurringEventPage <https://joyous.readthedocs.io/en/latest/reference/models/events.html#multidayrecurringeventpage>`_
+exists just as a proxy model which exposes this field.  It does not exist as a separate model in the database.
 But Wagtail does not have great support for proxy models
-[Issue 4973, PR 5202] and so this requires the trickery of HiddenNumDaysPanel as
-trying to edit a MultidayRecurringEventPage will bring up the form for
+(`Issue 4973 <https://github.com/wagtail/wagtail/issues/4973>`_)
+and so this requires the trickery of 
+HiddenNumDaysPanel 
+as trying to edit a MultidayRecurringEventPage will bring up the form for
 RecurringEventPage instead.
-The calculations for status, when, _getMyFirstDatetimeTo take account of
-num_days, so separate versions are not required for RecurringEventPage and
-MultidayRecurringEventPage.
+The calculations for 
+`status <https://joyous.readthedocs.io/en/latest/reference/models/events.html#ls.joyous.models.RecurringEventPage.status>`_, 
+`when <https://joyous.readthedocs.io/en/latest/reference/models/events.html#ls.joyous.models.RecurringEventPage.when>`_, 
+and 
+`_getMyFirstDatetimeTo <https://joyous.readthedocs.io/en/latest/reference/models/events.html#ls.joyous.models.RecurringEventPage._getMyFirstDatetimeTo>`_
+take account of num_days, so separate versions are not required for RecurringEventPage and MultidayRecurringEventPage.
+
+
 
 If EventBase which all the event types inherit from
 was not abstract, there would be a row in the EventBase table for every event
