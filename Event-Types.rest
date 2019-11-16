@@ -15,7 +15,7 @@ But mainly it is for usability.  We ask the user for the type of event up front
 and then we only display the options that make sense for that kind of event.
 
 So the database has completely separate models for 
-`SimpleEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#simpleeventpage>`_ ,
+`SimpleEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#simpleeventpage>`_,
 `MultidayEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#multidayeventpage>`_,
 `RecurringEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#recurringeventpage>`_ 
 and 
