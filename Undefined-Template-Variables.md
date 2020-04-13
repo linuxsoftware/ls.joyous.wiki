@@ -1,0 +1,1 @@
+Some of Joyous’s templates, rely upon the silence of the template system when a nonexistent variable is encountered.  This generates debug messages when the logging level for django.template is set to DEBUG.  However Joyous is working correctly and these are not errors.
