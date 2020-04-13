@@ -11,5 +11,5 @@ Some of Joyous’s templates, rely upon the silence of the template system when 
  * `listLink`, `weeklyLink` and `monthlyLink`  in `joyous/includes/events_view_choices.html`
  * `event.extra_information` and `event.cancellation_details` in `joyous/includes/event_item.html`
 
-### Message
+### Example message
 `Exception while resolving variable 'listLink' in template 'joyous/calendar_month.html'.`
