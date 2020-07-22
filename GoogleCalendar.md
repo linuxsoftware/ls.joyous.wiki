@@ -25,12 +25,12 @@ You can also export from GoogleCalendar and import in to a Joyous calendar. To d
 
 Joyous will now display your GoogleCalendar events, but you will have to manually repeat the process to re-sync them
 
-### Bugs in GoogleCalendar
+## Bugs in GoogleCalendar
 
 These bugs in GoogleCalendar's iCal import cause me problems
 
 1.  Cannot import a recurring event with more than about 80 EXDATEs.
-    See https://issuetracker.google.com/issues/144887161
+    See https://issuetracker.google.com/issues/36760387
 
 2.  Importing a recurring event with an EXDATE for the first occurence does not work.  (The first occurence remains un-cancelled.)
     This is a problem even with an iCal file exported from GoogleCalendar.
