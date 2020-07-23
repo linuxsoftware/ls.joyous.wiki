@@ -34,7 +34,7 @@ These bugs in GoogleCalendar's iCal import cause me problems
 
 2.  Importing a recurring event with an EXDATE for the first occurence does not work.  (The first occurence remains un-cancelled.)
     This is a problem even with an iCal file exported from GoogleCalendar.
-    TODO raise an issue with Google.
+    See https://issuetracker.google.com/issues/161939820
 
     Example
 
