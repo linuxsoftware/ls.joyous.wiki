@@ -39,8 +39,7 @@ and so this requires the trickery of
 HiddenNumDaysPanel,  
 as trying to edit a MultidayRecurringEventPage will bring up the form for
 RecurringEventPage instead.
-[
-[As at 2020-08-23: Not any more.  Time to re-investigate ProxyModels?  The issue is still open, but things have improved.]
+[As at 2020-08-23: Not any more.  Time to re-investigate ProxyModels?  The issue is still open, but things have improved.  Try converting MultidayEvents into a proxy model?]
 The calculations for 
 `status <https://joyous.readthedocs.io/en/latest/reference/models/events.html#ls.joyous.models.RecurringEventPage.status>`_, 
 `when <https://joyous.readthedocs.io/en/latest/reference/models/events.html#ls.joyous.models.RecurringEventPage.when>`_, 
