@@ -20,7 +20,9 @@ So the database has completely separate models for
 `RecurringEventPage <https://joyous.readthedocs.io/en/latest/topics/events.html#recurringeventpage>`_ 
 and 
 `PostponementPage <https://joyous.readthedocs.io/en/latest/topics/events.html#postponementpage>`_.
-Each of which must be queried to get all the events occurring.  This seems a bit clumsy.
+Each of which must be queried to get all the events occurring.  This seems clumsy.
+[`Django-Polymorphic <https://django-polymorphic.readthedocs.io/>`_ or 
+`Django-Model-Utils InheritanceManager <https://django-model-utils.readthedocs.io/en/latest/managers.html#inheritancemanager>`_ could be used to fix this?]
 It also means it is not easy to convert an event from one type to another.  The user must
 create a new event, manually copy the data over, and then delete the old one.
 
